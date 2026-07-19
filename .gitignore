@@ -1,4 +1,4 @@
-param-miner-lite
+/param-miner-lite
 *.exe
 dist/
 vendor/
