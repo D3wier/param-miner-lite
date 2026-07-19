@@ -1,0 +1,4 @@
+param-miner-lite
+*.exe
+dist/
+vendor/
